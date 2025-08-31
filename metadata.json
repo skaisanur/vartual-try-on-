@@ -1,0 +1,5 @@
+{
+  "name": "Copy of AI Virtual Try-On",
+  "description": "Upload a photo of yourself and an outfit to see a virtual try-on. The AI replaces your clothing with the selected outfit, adjusts the background to match, and keeps your face and hair untouched.",
+  "requestFramePermissions": []
+}
